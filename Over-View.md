@@ -2,7 +2,7 @@
 This project leverages **Docusaurus** to build a static website primarily for *technical documentation*. It enables users to write content using *Markdown*, configure the entire site's structure and appearance, and then easily *deploy* it online. The system supports *local development* for real-time preview and provides clear navigation through *sidebars*, making information well-organized and accessible.
 
 
-## Visual Overview
+## Visual Overview.
 
 ```mermaid
 flowchart TD
