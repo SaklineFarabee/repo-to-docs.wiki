@@ -205,4 +205,4 @@ As you can see, it's just a JavaScript object (`config`) that Docusaurus imports
 
 You've just learned about the most important file in any Docusaurus project: `docusaurus.config.js`! It's your website's blueprint, controlling everything from its name and web address to how its content is organized and how it looks. You saw how a simple change in this file can instantly update your site's identity.
 
-Next, we'll dive into creating the actual written content for your documentation. Get ready to learn about [Markdown Content](02_markdown_content_.md)!
+Next, we'll dive into creating the actual written content for your documentation. Get ready to learn about [Markdown Content](https://github.com/SaklineFarabee/repo-to-docs/wiki/Markdown-Content)!
