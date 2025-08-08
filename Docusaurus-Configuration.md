@@ -13,7 +13,7 @@ Let's say your newly created Docusaurus site has the title "My Site", and you wa
 The `docusaurus.config.js` file is organized into different sections, each controlling a specific part of your website. Let's look at the most important ones:
 
 ### 1. Basic Site Identity
-
+.
 This section defines the core details of your website, like its name, a catchy phrase (tagline), and its web address.
 
 ```javascript
