@@ -1,6 +1,6 @@
 # Chapter 2:
 
-In [Chapter 1: Docusaurus Configuration](01_docusaurus_configuration_.md), we learned about `docusaurus.config.js`, which is like the blueprint for your website. It tells Docusaurus the site's name, where things generally go, and what features to include. But a blueprint alone doesn't make a house a home, right? You need to fill it with furniture, decorations, and actual living spaces!
+In [Chapter 1: Docusaurus Configuration](https://github.com/SaklineFarabee/repo-to-docs/wiki/Docusaurus-Configuration), we learned about `docusaurus.config.js`, which is like the blueprint for your website. It tells Docusaurus the site's name, where things generally go, and what features to include. But a blueprint alone doesn't make a house a home, right? You need to fill it with furniture, decorations, and actual living spaces!
 
 This is where **Markdown Content** comes in. It's the "stuff" you put inside your website's pages. Think of it as the actual chapters of a book, where each file contains the text, images, and links for a specific topic.
 
